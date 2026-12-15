@@ -461,3 +461,8 @@ MIT — see [LICENSE](./LICENSE)
 Built by [Hindsight AI](https://hindsight.ai) <img src="https://umami-pixel.chris-latimer.workers.dev/?id=a8b043e6-6964-454d-80df-69b69d3f0d50&host=github.com&url=/vectorize-io/hindsight" width="1" height="1" alt="" />
 
 
+
+
+## Mirror maintenance
+
+This repository contains the Hindsight open-source project. Upstream documentation, licensing and authorship are retained; the upstream repository is [hindsightai/hindsight](https://github.com/hindsightai/hindsight). No project deployment was identified in the connected Vercel/Render accounts. Consult upstream release and security guidance before changing dependencies or running services.
